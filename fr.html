@@ -17,4 +17,5 @@ dialogs.forEach(d=>{d.addEventListener('close',()=>{d.querySelectorAll('video').
 function fromHash(){if(location.hash.startsWith('#project-'))openProject(location.hash.slice(9),null,false);}window.addEventListener('hashchange',fromHash);fromHash();
 
 document.getElementById('language-switch').addEventListener('click',function(){this.href=this.href.split('#')[0]+location.hash;});
-</script></body></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4021b76398f1449bb335aaa58746d924"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
